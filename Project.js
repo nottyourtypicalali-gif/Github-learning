@@ -5,3 +5,7 @@ let goal = "Learn Programming";
 console.log("My name is" + name);
 console.log("My age is" + age);
 console.log("My goal is" + goal);
+
+function showMessage() {
+  document.getElementById("message").textcontent = "Hey, you just pressed this button";
+}
