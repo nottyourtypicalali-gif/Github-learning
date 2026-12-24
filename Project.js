@@ -8,5 +8,6 @@ console.log("My age is " + age);
 console.log("My goal is " + goal);
 
 function showMessage() {
-    document.getElementById("message").textContent = "Hey, you just pressed this button";
+    document.getElementById("message").textContent =
+        "Hey, you just pressed this button!";
 }
