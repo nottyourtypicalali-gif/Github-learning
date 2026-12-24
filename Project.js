@@ -9,5 +9,5 @@ console.log("My goal is " + goal);
 
 function showMessage() {
     document.getElementById("message").textContent =
-        "Hey, I am the creator of this Github project, my name is " + name", I am "+12 "years old";
+        "Hey, I am the creator of this Github project, my name is ${name}, I am ${age} years old";
 }
